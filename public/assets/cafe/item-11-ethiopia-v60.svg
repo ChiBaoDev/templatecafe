@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 310" fill="none">
+  <!-- Carafe Base -->
+  <path d="M116 146 H224 L250 246 C254 264 238 278 170 278 C102 278 86 264 90 246 Z" fill="rgba(255,249,236,0.35)" stroke="#102a56" stroke-width="5"/>
+  <path d="M100 208 H240 L248 244 C251 260 236 272 170 272 C104 272 89 260 92 244 Z" fill="#9c4714" opacity="0.9"/>
+  <path d="M226 164 H254 C272 164 278 184 276 206 C274 226 262 238 244 238" stroke="#102a56" stroke-width="10" stroke-linecap="round"/>
+  <!-- Dripper -->
+  <path d="M98 52 H242 L198 142 H142 Z" fill="#fff9ec" stroke="#102a56" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M118 68 L152 134 M146 64 L164 134 M174 64 L176 134 M202 64 L188 134 M222 68 L196 134" stroke="rgba(9,68,186,0.22)" stroke-width="4" stroke-linecap="round"/>
+  <rect x="128" y="138" width="84" height="14" rx="7" fill="#e5f36d" stroke="#102a56" stroke-width="4"/>
+  <ellipse cx="170" cy="52" rx="72" ry="14" fill="#fff9ec" stroke="#102a56" stroke-width="5"/>
+</svg>

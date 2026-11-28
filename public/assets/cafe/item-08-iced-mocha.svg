@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 310" fill="none">
+  <defs>
+    <linearGradient id="icedL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d1e0e"/>
+      <stop offset="55%" stop-color="#5c3018"/>
+      <stop offset="100%" stop-color="#874e2a"/>
+    </linearGradient>
+  </defs>
+  <path d="M214 26 L178 130" stroke="#e5f36d" stroke-width="10" stroke-linecap="round"/><path d="M214 26 L178 130" stroke="#102a56" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M96 86 H224 L206 266 C204 276 190 282 160 282 C130 282 116 276 114 266 Z" fill="url(#icedL)" stroke="#102a56" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Ice Cubes -->
+  <rect x="116" y="102" width="36" height="34" rx="8" fill="rgba(255,255,255,0.68)" stroke="#fff9ec" stroke-width="3" transform="rotate(-12 134 119)"/>
+  <rect x="158" y="96" width="38" height="36" rx="8" fill="rgba(255,255,255,0.72)" stroke="#fff9ec" stroke-width="3" transform="rotate(14 177 114)"/>
+  <rect x="134" y="142" width="34" height="34" rx="8" fill="rgba(255,255,255,0.45)" stroke="#fff9ec" stroke-width="2.5" transform="rotate(6 151 159)"/>
+  <!-- Swirl & Glass Shine -->
+  <path d="M112 184 C140 202 182 170 208 194" stroke="rgba(255,249,236,0.65)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M114 106 L124 252" stroke="rgba(255,255,255,0.48)" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="160" cy="86" rx="64" ry="15" fill="rgba(255,249,236,0.55)" stroke="#102a56" stroke-width="5"/>
+</svg>

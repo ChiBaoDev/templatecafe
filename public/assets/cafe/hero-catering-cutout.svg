@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" fill="none">
+  <!-- Carrier Box -->
+  <path d="M64 146 H296 L284 268 H76 Z" fill="#fff9ec" stroke="#102a56" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="60" y="138" width="240" height="22" rx="8" fill="#e5f36d" stroke="#102a56" stroke-width="5"/>
+  <!-- Handle & Cups inside -->
+  <path d="M104 72 H152 L144 138 H112 Z" fill="#0944ba" stroke="#102a56" stroke-width="4"/>
+  <path d="M156 64 H204 L196 138 H164 Z" fill="#d98a4e" stroke="#102a56" stroke-width="4"/>
+  <path d="M208 72 H256 L248 138 H216 Z" fill="#0944ba" stroke="#102a56" stroke-width="4"/>
+  <rect x="98" y="60" width="60" height="14" rx="6" fill="#fff9ec" stroke="#102a56" stroke-width="4"/>
+  <rect x="150" y="52" width="60" height="14" rx="6" fill="#fff9ec" stroke="#102a56" stroke-width="4"/>
+  <rect x="202" y="60" width="60" height="14" rx="6" fill="#fff9ec" stroke="#102a56" stroke-width="4"/>
+  <text x="180" y="218" text-anchor="middle" fill="#0944ba" font-family="'Lilita One', sans-serif" font-size="24">SUNDAY BREW</text>
+  <text x="180" y="244" text-anchor="middle" fill="#102a56" font-family="Inter, sans-serif" font-weight="700" font-size="14">TASTING BOX · 6 CUPS</text>
+</svg>

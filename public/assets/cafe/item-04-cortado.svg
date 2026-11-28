@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 300" fill="none">
+  <defs>
+    <linearGradient id="cupBody" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#d6edff"/>
+      <stop offset="70%" stop-color="#d6edff"/>
+      <stop offset="100%" stop-color="#a7ccf0"/>
+    </linearGradient>
+    <radialGradient id="crema" cx="0.45" cy="0.45" r="0.6">
+      <stop offset="0%" stop-color="#9c5628"/>
+      <stop offset="100%" stop-color="#4e260e"/>
+    </radialGradient>
+  </defs>
+  <!-- Saucer -->
+  <ellipse cx="164" cy="250" rx="108" ry="26" fill="#f3e7cf" stroke="#102a56" stroke-width="5"/>
+  <ellipse cx="164" cy="246" rx="64" ry="13" fill="rgba(16,42,86,0.12)"/>
+  <!-- Handle -->
+  <path d="M238 126 H262 C282 126 290 146 288 166 C286 196 270 208 248 208 H228" stroke="#a7ccf0" stroke-width="22" stroke-linecap="round"/>
+  <path d="M238 126 H262 C282 126 290 146 288 166 C286 196 270 208 248 208 H228" stroke="#102a56" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- Cup Body -->
+  <path d="M78 110 H250 L236 212 C232 240 204 252 164 252 C124 252 96 240 92 212 Z" fill="url(#cupBody)" stroke="#102a56" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Highlight -->
+  <path d="M98 134 C100 179 106 209 114 224" stroke="rgba(255,255,255,0.45)" stroke-width="10" stroke-linecap="round"/>
+  <!-- Rim & Coffee Surface -->
+  <ellipse cx="164" cy="110" rx="86" ry="30" fill="#fff9ec" stroke="#102a56" stroke-width="5"/>
+  <ellipse cx="164" cy="112" rx="74" ry="23" fill="url(#crema)"/>
+  <ellipse cx="164" cy="112" rx="46" ry="12" stroke="#fff9ec" stroke-width="5" fill="none"/><circle cx="164" cy="112" r="10" fill="#fff9ec"/>
+</svg>

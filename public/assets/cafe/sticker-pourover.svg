@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" fill="none">
+  <defs>
+    <filter id="diecut" x="-20%" y="-20%" width="140%" height="140%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="8" result="dilated"/>
+      <feFlood flood-color="#fff9ec" result="cream"/>
+      <feComposite in="cream" in2="dilated" operator="in" result="outline"/>
+      <feMerge>
+        <feMergeNode in="outline"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#diecut)">
+    
+  <path d="M44 36 H100 L82 68 H62 Z" fill="#e5f36d" stroke="#0944ba" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M50 70 H94 L104 114 H40 Z" fill="#fff9ec" stroke="#0944ba" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M46 90 H98 L102 111 H42 Z" fill="#0944ba"/>
+  <path d="M96 76 H109 C115 76 118 82 118 90 C118 98 114 104 107 104 H102" stroke="#0944ba" stroke-width="5" stroke-linecap="round"/>
+
+    <path d="M28 32 L31 39 L38 42 L31 45 L28 52 L25 45 L18 42 L25 39 Z" fill="#e5f36d" stroke="#0944ba" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+</svg>

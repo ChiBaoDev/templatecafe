@@ -1,0 +1,73 @@
+:root {
+  /* Core Sunday Brew Design Tokens (exact Framer tokens) */
+  --token-royal-blue: #0944ba;
+  --token-royal-blue-rgb: 9, 68, 186;
+  --token-warm-cream: #fff9ec;
+  --token-warm-cream-rgb: 255, 249, 236;
+  --token-citron: #e5f36d;
+  --token-citron-rgb: 229, 243, 109;
+  --token-deep-navy: #102a56;
+  --token-deep-navy-rgb: 16, 42, 86;
+  --token-sky-blue: #d6edff;
+  --token-border-blue: #81a8d1;
+  --token-burnt-orange: #da440d;
+  --token-charcoal: #0d120b;
+
+  /* Font Families (Native Vietnamese Support) */
+  --font-display: 'Paytone One', sans-serif;
+  --font-body: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Exact Framer Breakpoint Typography Scale */
+  --h1-size: 92px;
+  --h2-size: 64px;
+  --h3-size: 28px;
+  --intro-size: 22px;
+  --body-size: 18px;
+  --small-size: 16px;
+  --cta-size: 18px;
+
+  /* Layout Spacing */
+  --section-pad-top: 160px;
+  --section-pad-x: 72px;
+  --section-pad-bottom: 96px;
+  --container-max: 1440px;
+
+  /* Radii & Shadows */
+  --radius-card: 16px;
+  --radius-photo: 11px;
+  --radius-filter: 24px;
+  --shadow-card: 1px 1px 50px 0px rgba(0, 0, 0, 0.08);
+  --shadow-polaroid: 0px 3px 10px 0px rgba(16, 42, 86, 0.08);
+  --shadow-cutout-ground: radial-gradient(
+    ellipse at center,
+    rgba(6, 18, 52, 0.62) 0%,
+    rgba(6, 18, 52, 0.28) 44%,
+    rgba(6, 18, 52, 0) 76%
+  );
+}
+
+@media (max-width: 1199.98px) {
+  :root {
+    --h1-size: 78px;
+    --h2-size: 48px;
+    --h3-size: 24px;
+    --section-pad-top: 128px;
+    --section-pad-x: 40px;
+    --section-pad-bottom: 80px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  :root {
+    --h1-size: 50px;
+    --h2-size: 36px;
+    --h3-size: 22px;
+    --intro-size: 18px;
+    --body-size: 16px;
+    --small-size: 14px;
+    --cta-size: 16px;
+    --section-pad-top: 96px;
+    --section-pad-x: 20px;
+    --section-pad-bottom: 60px;
+  }
+}

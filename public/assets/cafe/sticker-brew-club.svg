@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150" fill="none">
+  <defs>
+    <filter id="club-cut" x="-15%" y="-15%" width="130%" height="130%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="7" result="d"/>
+      <feFlood flood-color="#fff9ec" result="c"/>
+      <feComposite in="c" in2="d" operator="in" result="o"/>
+      <feMerge>
+        <feMergeNode in="o"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#club-cut)">
+    <path d="M34 46 C22 28 46 14 68 22 C84 8 112 12 120 26 C142 18 164 40 152 62 C166 84 146 114 122 110 C106 130 72 130 58 114 C32 120 16 96 26 74 C14 64 20 48 34 46 Z" fill="#e5f36d"/>
+    <text x="90" y="61" text-anchor="middle" fill="#0944ba" font-family="'Paytone One', 'Arial Black', sans-serif" font-size="28" letter-spacing="-0.5">HỘI</text>
+    <text x="90" y="93" text-anchor="middle" fill="#0944ba" font-family="'Paytone One', 'Arial Black', sans-serif" font-size="25" letter-spacing="-0.5">CÀ PHÊ</text>
+    <circle cx="72" cy="109" r="3.8" fill="#0944ba"/>
+    <circle cx="88" cy="112" r="3.8" fill="#0944ba"/>
+    <circle cx="104" cy="108" r="3.8" fill="#0944ba"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 310" fill="none">
+  <defs>
+    <linearGradient id="brewG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5e2a0c"/>
+      <stop offset="100%" stop-color="#2d1204"/>
+    </linearGradient>
+  </defs>
+  <!-- Bottle -->
+  <rect x="68" y="96" width="94" height="176" rx="22" fill="url(#brewG)" stroke="#102a56" stroke-width="5"/>
+  <path d="M94 44 H136 V84 L154 102 H76 L94 84 Z" fill="#5e2a0c" stroke="#102a56" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="90" y="30" width="50" height="18" rx="6" fill="#0944ba" stroke="#102a56" stroke-width="4"/>
+  <rect x="78" y="148" width="74" height="72" rx="10" fill="#fff9ec" stroke="#102a56" stroke-width="4"/>
+  <text x="115" y="182" text-anchor="middle" fill="#0944ba" font-family="'Lilita One', sans-serif" font-size="18">COLD</text>
+  <text x="115" y="204" text-anchor="middle" fill="#0944ba" font-family="'Lilita One', sans-serif" font-size="18">BREW</text>
+  <!-- Lowball Glass -->
+  <path d="M180 156 H274 L264 264 C263 271 254 276 227 276 C200 276 191 271 190 264 Z" fill="url(#brewG)" stroke="#102a56" stroke-width="5"/>
+  <rect x="202" y="166" width="38" height="36" rx="8" fill="rgba(255,249,236,0.58)" stroke="#fff9ec" stroke-width="3" transform="rotate(-10 221 184)"/>
+  <ellipse cx="227" cy="156" rx="47" ry="12" fill="rgba(255,249,236,0.4)" stroke="#102a56" stroke-width="4"/>
+</svg>

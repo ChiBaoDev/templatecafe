@@ -1,0 +1,508 @@
+{
+  "brand": {
+    "name": "Sunday Brew",
+    "tagline": "Một chút rang thơm. Trọn ngày an yên.",
+    "footerWordmark": "CÀ PHÊ",
+    "address": "18 Phố Chợ, Quận 1, TP.HCM",
+    "hoursWeekdays": "Thứ 3 – Thứ 6: 7:00 – 15:00",
+    "hoursWeekend": "Thứ 7 – Chủ Nhật: 8:00 – 14:00",
+    "hoursClosed": "Thứ 2: Nghỉ",
+    "email": "xin-chao@sundaybrew.vn",
+    "phone": "0901 234 891",
+    "instagramHandle": "@sundaybrew.vn",
+    "instagramUrl": "https://instagram.com",
+    "mapsUrl": "https://maps.google.com",
+    "headerCtaLabel": "Xem Thực Đơn",
+    "headerCtaHref": "/menu",
+    "copyrightText": "© 2026 Sunday Brew Café"
+  },
+  "assets": {
+    "brandLogo": "/assets/cafe/brand-logo.svg",
+    "heroTexture": "/assets/cafe/hero-texture.png",
+    "cardTexture": "/assets/cafe/card-texture.png",
+    "heroHomeCutout": "/assets/cafe/hero-home-cutout.png",
+    "heroMenuCutout": "/assets/cafe/hero-menu-cutout.png",
+    "heroCafeCutout": "/assets/cafe/hero-cafe-cutout.png",
+    "heroCateringCutout": "/assets/cafe/hero-catering-cutout.png",
+    "aboutHomePhoto": "/assets/cafe/about-barista.jpg",
+    "storefrontPhoto": "/assets/cafe/storefront.jpg",
+    "ourCafeTeamPhoto": "/assets/cafe/our-cafe-team.jpg",
+    "cateringBox6Photo": "/assets/cafe/box-6.jpg",
+    "cateringBox12Photo": "/assets/cafe/box-12.jpg",
+    "notFoundIllustration": "/assets/cafe/404-coffee-plate.svg"
+  },
+  "uiIcons": {
+    "faqPlusIcon": "/assets/cafe/icon-faq-plus.svg",
+    "faqCloseIcon": "/assets/cafe/icon-faq-close.svg",
+    "mobileMenuIcon": "/assets/cafe/icon-menu.svg",
+    "mobileCloseIcon": "/assets/cafe/icon-close.svg",
+    "photoWatermarkIcon": "/assets/cafe/icon-watermark-cup.svg"
+  },
+  "stickers": {
+    "heroHomeBadge": {
+      "id": "hero-home-badge",
+      "label": "Huy hiệu Hội Cà Phê",
+      "image": "/assets/cafe/sticker-brew-club.svg",
+      "rotation": -7
+    },
+    "heroHomeFloat": {
+      "id": "hero-home-float",
+      "label": "Sticker Ly Cà Phê Nóng",
+      "image": "/assets/cafe/sticker-latte.svg",
+      "rotation": -10
+    },
+    "heroMenuLeft": {
+      "id": "hero-menu-left",
+      "label": "Sticker Ly Cà Phê Đá",
+      "image": "/assets/cafe/sticker-iced.svg",
+      "rotation": -7
+    },
+    "heroMenuRight": {
+      "id": "hero-menu-right",
+      "label": "Sticker Cốc Trái Tim",
+      "image": "/assets/cafe/sticker-heart-cup.svg",
+      "rotation": 10
+    },
+    "heroCafeLeft": {
+      "id": "hero-cafe-left",
+      "label": "Sticker Phễu Pour Over",
+      "image": "/assets/cafe/sticker-pourover.svg",
+      "rotation": -8
+    },
+    "heroCafeRight": {
+      "id": "hero-cafe-right",
+      "label": "Sticker Hạt Rang",
+      "image": "/assets/cafe/sticker-beans.svg",
+      "rotation": 9
+    },
+    "heroCateringLeft": {
+      "id": "hero-catering-left",
+      "label": "Sticker Ly Mang Đi",
+      "image": "/assets/cafe/sticker-takeaway.svg",
+      "rotation": -8
+    },
+    "heroCateringRight": {
+      "id": "hero-catering-right",
+      "label": "Sticker Cốc Trái Tim",
+      "image": "/assets/cafe/sticker-heart-cup.svg",
+      "rotation": 9
+    },
+    "marquee": [
+      {
+        "id": "mq-1",
+        "label": "Hội Cà Phê",
+        "image": "/assets/cafe/sticker-brew-club.svg",
+        "rotation": -8
+      },
+      {
+        "id": "mq-2",
+        "label": "Nghệ Thuật Latte",
+        "image": "/assets/cafe/sticker-latte.svg",
+        "rotation": 6
+      },
+      {
+        "id": "mq-3",
+        "label": "Cà Phê Đá",
+        "image": "/assets/cafe/sticker-iced.svg",
+        "rotation": -6
+      },
+      {
+        "id": "mq-4",
+        "label": "Pour Over",
+        "image": "/assets/cafe/sticker-pourover.svg",
+        "rotation": 8
+      },
+      {
+        "id": "mq-5",
+        "label": "Hạt Cà Phê",
+        "image": "/assets/cafe/sticker-beans.svg",
+        "rotation": -9
+      },
+      {
+        "id": "mq-6",
+        "label": "Ấm Moka",
+        "image": "/assets/cafe/sticker-moka.svg",
+        "rotation": 5
+      },
+      {
+        "id": "mq-7",
+        "label": "Tay Pha Espresso",
+        "image": "/assets/cafe/sticker-portafilter.svg",
+        "rotation": -7
+      },
+      {
+        "id": "mq-8",
+        "label": "Tách Trái Tim",
+        "image": "/assets/cafe/sticker-heart-cup.svg",
+        "rotation": 7
+      },
+      {
+        "id": "mq-9",
+        "label": "Matcha",
+        "image": "/assets/cafe/sticker-matcha.svg",
+        "rotation": -5
+      }
+    ],
+    "footerNudge": [
+      {
+        "id": "fn-1",
+        "label": "Hội Cà Phê",
+        "image": "/assets/cafe/sticker-brew-club.svg",
+        "rotation": -12
+      },
+      {
+        "id": "fn-2",
+        "label": "Ấm Moka",
+        "image": "/assets/cafe/sticker-moka.svg",
+        "rotation": 10
+      },
+      {
+        "id": "fn-3",
+        "label": "Tách Trái Tim",
+        "image": "/assets/cafe/sticker-heart-cup.svg",
+        "rotation": -7
+      },
+      {
+        "id": "fn-4",
+        "label": "Hạt Rang",
+        "image": "/assets/cafe/sticker-beans.svg",
+        "rotation": 14
+      },
+      {
+        "id": "fn-5",
+        "label": "Bánh Sừng Bò",
+        "image": "/assets/cafe/sticker-croissant.svg",
+        "rotation": -9
+      }
+    ],
+    "aboutSticker": {
+      "id": "about-sticker",
+      "label": "Sticker Tách Latte",
+      "image": "/assets/cafe/sticker-latte.svg",
+      "rotation": 6
+    }
+  },
+  "photoStack": [
+    {
+      "id": "ps-1",
+      "caption": "Ly latte nóng trên bàn đá mỗi sáng",
+      "image": "/assets/cafe/stack-1.jpg"
+    },
+    {
+      "id": "ps-2",
+      "caption": "Rót lớp bọt sữa mịn vẽ hình lá",
+      "image": "/assets/cafe/stack-2.jpg"
+    },
+    {
+      "id": "ps-3",
+      "caption": "Cà phê ủ lạnh đón nắng hiên quán",
+      "image": "/assets/cafe/stack-3.jpg"
+    },
+    {
+      "id": "ps-4",
+      "caption": "Căn chỉnh hạt đơn nguồn mỗi sáng sớm",
+      "image": "/assets/cafe/stack-4.jpg"
+    },
+    {
+      "id": "ps-5",
+      "caption": "Góc bàn nhỏ ấm áp cuối tuần",
+      "image": "/assets/cafe/stack-5.jpg"
+    }
+  ],
+  "cardStacks": {
+    "howToOrder": [
+      {
+        "id": "order-1",
+        "title": "Ghé thẳng quán.",
+        "body": "Kéo một chiếc ghế cạnh quầy pha chế đầy nắng trên Phố Chợ. Tụi mình chiết xuất từng shot espresso mới và rót cà phê giấy lọc suốt buổi sáng.",
+        "image": "/assets/cafe/card-order-visit.jpg",
+        "ctaLabel": "Xem thực đơn",
+        "ctaHref": "/menu"
+      },
+      {
+        "id": "order-2",
+        "title": "Đặt hộp cho nhóm.",
+        "body": "Sắp họp nhóm sáng, ra mắt studio hay brunch cuối tuần? Đặt trước hộp cà phê ủ lạnh và bình giữ nhiệt trước 48 giờ nhé.",
+        "image": "/assets/cafe/card-order-box.jpg",
+        "ctaLabel": "Đặt hộp nhóm",
+        "ctaHref": "/catering"
+      }
+    ],
+    "ourProcess": [
+      {
+        "id": "proc-1",
+        "title": "01. Rang mẻ nhỏ mỗi tuần",
+        "body": "Chọn lọc từng lô hạt truy xuất nguồn gốc, rang mức sáng đến vừa vào thứ Ba để vị ngọt và hương hoa quả nổi bật rõ nét.",
+        "image": "/assets/cafe/process-1.jpg"
+      },
+      {
+        "id": "proc-2",
+        "title": "02. Căn chỉnh lúc bình minh",
+        "body": "Trước khi mở cửa lúc 7 giờ sáng, barista nếm thử và chỉnh cỡ xay, nhiệt độ nước cùng thời gian chiết xuất chuẩn từng giây.",
+        "image": "/assets/cafe/process-2.jpg"
+      },
+      {
+        "id": "proc-3",
+        "title": "03. Rót trọn vẹn từng tách",
+        "body": "Dù là tách flat white béo mịn hay bình V60 ủ chậm 3 phút, mỗi ly nước đều được chăm chút để buổi sáng thêm rạng rỡ.",
+        "image": "/assets/cafe/process-3.jpg"
+      }
+    ],
+    "cateringProcess": [
+      {
+        "id": "cat-1",
+        "title": "01. Gửi kế hoạch buổi tiệc",
+        "body": "Cho tụi mình biết số lượng khách, ngày nhận và sở thích sữa hạt tối thiểu 48 giờ trước buổi gặp mặt.",
+        "image": "/assets/cafe/catering-1.jpg"
+      },
+      {
+        "id": "cat-2",
+        "title": "02. Phối vị theo gu nhóm",
+        "body": "Kết hợp bình giữ nhiệt cà phê phin/máy, chai cold brew ủ lạnh, latte yến mạch và bánh sừng bò nướng mới.",
+        "image": "/assets/cafe/catering-2.jpg"
+      },
+      {
+        "id": "cat-3",
+        "title": "03. Nhận hộp & thưởng thức",
+        "body": "Mọi phần được đóng gói giữ nhiệt gọn gàng kèm ly giấy, nắp, sữa tươi, sữa yến mạch và que khuấy sẵn sàng phục vụ.",
+        "image": "/assets/cafe/catering-3.jpg"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "all",
+      "label": "Tất cả",
+      "icon": "/assets/cafe/cat-all.svg"
+    },
+    {
+      "id": "espresso",
+      "label": "Espresso",
+      "icon": "/assets/cafe/cat-espresso.svg"
+    },
+    {
+      "id": "cold-iced",
+      "label": "Cà phê lạnh",
+      "icon": "/assets/cafe/cat-cold.svg"
+    },
+    {
+      "id": "pour-over-tea",
+      "label": "Pour Over & Trà",
+      "icon": "/assets/cafe/cat-pourover.svg"
+    },
+    {
+      "id": "cafe-bites",
+      "label": "Bánh ăn kèm",
+      "icon": "/assets/cafe/cat-bites.svg"
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "m-01",
+      "name": "Espresso Đôi Nguyên Bản",
+      "price": "45.000đ",
+      "category": "espresso",
+      "description": "Chiết xuất đôi đậm mượt, thoảng hương hạt phỉ rang và sô-cô-la sữa.",
+      "image": "/assets/cafe/item-01-espresso.png",
+      "bestSeller": false
+    },
+    {
+      "id": "m-02",
+      "name": "Flat White Chủ Nhật",
+      "price": "55.000đ",
+      "category": "espresso",
+      "description": "Double ristretto hòa quyện lớp bọt sữa tươi hoặc sữa yến mạch mịn.",
+      "image": "/assets/cafe/item-02-flatwhite.png",
+      "bestSeller": true
+    },
+    {
+      "id": "m-03",
+      "name": "Cappuccino Nhung Mịn",
+      "price": "58.000đ",
+      "category": "espresso",
+      "description": "Espresso cân bằng cùng lớp bọt sữa bồng bềnh và bột cacao nguyên chất.",
+      "image": "/assets/cafe/item-03-cappuccino.png",
+      "bestSeller": true
+    },
+    {
+      "id": "m-04",
+      "name": "Cortado Mật Ong",
+      "price": "52.000đ",
+      "category": "espresso",
+      "description": "Tỷ lệ cân bằng espresso và sữa yến mạch ấm điểm chút mật ong hoa.",
+      "image": "/assets/cafe/item-04-cortado.png",
+      "bestSeller": false
+    },
+    {
+      "id": "m-05",
+      "name": "Latte Caramel Yến Mạch",
+      "price": "65.000đ",
+      "category": "cold-iced",
+      "description": "Caramel bơ nâu nhà làm quyện espresso lạnh, sữa yến mạch và đá viên.",
+      "image": "/assets/cafe/item-05-iced-latte.png",
+      "bestSeller": true
+    },
+    {
+      "id": "m-06",
+      "name": "Cold Brew Ủ Lạnh 18 Giờ",
+      "price": "60.000đ",
+      "category": "cold-iced",
+      "description": "Ủ lạnh chậm qua đêm giữ trọn vị ngọt cacao êm dịu và hậu vị quả mọng.",
+      "image": "/assets/cafe/item-06-cold-brew.png",
+      "bestSeller": true
+    },
+    {
+      "id": "m-07",
+      "name": "Espresso Tonic Hương Thảo",
+      "price": "68.000đ",
+      "category": "cold-iced",
+      "description": "Espresso Ethiopia rót nhẹ trên nền tonic mát lạnh, cam tươi và đá.",
+      "image": "/assets/cafe/item-07-espresso-tonic.png",
+      "bestSeller": true
+    },
+    {
+      "id": "m-08",
+      "name": "Mocha Đen Đá",
+      "price": "65.000đ",
+      "category": "cold-iced",
+      "description": "Sô-cô-la đen ganache lắc cùng double espresso và sữa tươi mát lạnh.",
+      "image": "/assets/cafe/item-08-iced-mocha.png",
+      "bestSeller": false
+    },
+    {
+      "id": "m-09",
+      "name": "Cold Brew Kem Muối Vani",
+      "price": "68.000đ",
+      "category": "cold-iced",
+      "description": "Cà phê ủ lạnh phủ lớp kem tươi vani Madagascar đánh bông mặn nhẹ.",
+      "image": "/assets/cafe/item-09-salted-cream.png",
+      "bestSeller": false
+    },
+    {
+      "id": "m-10",
+      "name": "Espresso Lắc Đường Nâu",
+      "price": "62.000đ",
+      "category": "cold-iced",
+      "description": "Espresso lắc tay cùng si-rô đường mía quế và phủ sữa yến mạch lạnh.",
+      "image": "/assets/cafe/item-10-oat-shaken.png",
+      "bestSeller": false
+    },
+    {
+      "id": "m-11",
+      "name": "Pour Over Ethiopia V60",
+      "price": "70.000đ",
+      "category": "pour-over-tea",
+      "description": "Rót tay bằng phễu V60, bùng nổ hương hoa nhài, đào trắng và cam chanh.",
+      "image": "/assets/cafe/item-11-ethiopia-v60.png",
+      "bestSeller": false
+    },
+    {
+      "id": "m-12",
+      "name": "Colombia Pink Bourbon Kalita",
+      "price": "72.000đ",
+      "category": "pour-over-tea",
+      "description": "Cà phê lọc đáy phẳng êm mượt vị bưởi hồng, mía ngọt và quýt chín.",
+      "image": "/assets/cafe/item-12-kalita-colombia.png",
+      "bestSeller": false
+    },
+    {
+      "id": "m-13",
+      "name": "Matcha Đá Nghi Lễ Uji",
+      "price": "65.000đ",
+      "category": "pour-over-tea",
+      "description": "Bột trà xanh Uji thu hoạch đầu mùa đánh chổi tay trên sữa yến mạch đá.",
+      "image": "/assets/cafe/item-13-iced-matcha.png",
+      "bestSeller": true
+    },
+    {
+      "id": "m-14",
+      "name": "Hojicha Latte Rang Ấm",
+      "price": "60.000đ",
+      "category": "pour-over-tea",
+      "description": "Trà xanh rang Kyoto ấm áp, dậy hương caramel nướng và hạt rang bùi.",
+      "image": "/assets/cafe/item-14-hojicha-latte.png",
+      "bestSeller": false
+    },
+    {
+      "id": "m-15",
+      "name": "Affogato Kem Vani",
+      "price": "70.000đ",
+      "category": "cafe-bites",
+      "description": "Kem gelato sữa tươi mềm mịn rưới trực tiếp shot espresso nóng hổi.",
+      "image": "/assets/cafe/item-15-affogato.png",
+      "bestSeller": false
+    },
+    {
+      "id": "m-16",
+      "name": "Tiramisu Cà Phê Mascarpone",
+      "price": "75.000đ",
+      "category": "cafe-bites",
+      "description": "Bánh savoiardi thấm đẫm espresso xếp lớp kem mascarpone béo mịn.",
+      "image": "/assets/cafe/item-16-tiramisu.png",
+      "bestSeller": false
+    },
+    {
+      "id": "m-17",
+      "name": "Bánh Sừng Bò Bơ Lên Men",
+      "price": "48.000đ",
+      "category": "cafe-bites",
+      "description": "Vỏ bánh nghìn lớp giòn rụm nướng mới mỗi sáng, cực hợp với Flat White.",
+      "image": "/assets/cafe/item-17-butter-croissant.png",
+      "bestSeller": false
+    },
+    {
+      "id": "m-18",
+      "name": "Cookie Espresso Sô-Cô-La",
+      "price": "42.000đ",
+      "category": "cafe-bites",
+      "description": "Bánh quy bơ nâu dẻo mềm hòa sô-cô-la đen 70% và cà phê muối biển.",
+      "image": "/assets/cafe/item-18-espresso-cookie.png",
+      "bestSeller": false
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Mình có cần đặt trước khi ghé uống buổi sáng không?",
+      "answer": "Không cần đâu nhé! Bạn chỉ cần ghé thẳng quầy bar trên Phố Chợ — tụi mình pha espresso và ủ pour over liên tục từ 7 giờ sáng."
+    },
+    {
+      "id": "faq-2",
+      "question": "Quán có nhận đặt hộp cà phê mang đi cho công ty không?",
+      "answer": "Có ạ! Tụi mình đóng gói hộp giữ nhiệt 6 ly, 12 ly và set chai cold brew khi bạn gửi yêu cầu trước 48 giờ ở trang Đặt tiệc."
+    },
+    {
+      "id": "faq-3",
+      "question": "Quán có các lựa chọn sữa hạt không?",
+      "answer": "Tụi mình luôn có sẵn sữa yến mạch, sữa hạnh nhân và sữa đậu nành pha chế chuẩn barista, cùng dòng pour over nguyên bản."
+    },
+    {
+      "id": "faq-4",
+      "question": "Quán có bán cà phê hạt rang nguyên chất hay xay sẵn không?",
+      "answer": "Mọi mẻ rang theo mùa đều có túi 250g tại quầy, và tụi mình sẵn sàng xay đúng cỡ cho máy espresso, AeroPress, V60 hay French press."
+    }
+  ],
+  "copy": {
+    "homeHeroTitle": "Chút rang thơm,\nTrọn niềm vui",
+    "homeHeroSubtitle": "Espresso rang mẻ nhỏ, latte yến mạch sánh mịn và pour over pha chậm mỗi sáng tại Phố Chợ.",
+    "homeAboutTitle": "Chút hơi ấm.\nTrọn ngày Chủ Nhật.",
+    "homeAboutBody": "Sunday Brew bắt đầu từ một chiếc máy pha nhỏ, khung cửa sổ đầy nắng và mong muốn cà phê góc phố luôn thật thư thả. Mỗi sớm mai mở đầu bằng những shot espresso chuẩn vị, tách gốm ấm tay và nụ cười thân quen.",
+    "homeBestSellerTitle": "Món bán chạy nhất",
+    "homeHowToOrderTitle": "Cách đặt món",
+    "homeVisitTitle": "Ghé quán nhé.",
+    "homeFaqTitle": "Vài điều bạn có thể thắc mắc.",
+    "followStackTitle": "Theo dõi hương cà phê.",
+    "menuHeroTitle": "Chọn ly cà phê hợp gu.",
+    "menuSectionTitle": "Pha mới mỗi sáng từ quầy bar.",
+    "cafeHeroTitle": "Hạt ngon.\nBạn hiền.",
+    "cafeAboutTitle": "Một quán cà phê cho nhịp sống mỗi ngày.",
+    "cafeAboutBody": "Tụi mình rang từng mẻ nhỏ mỗi tuần, chăm chút từng giọt nước pha để giữ vị ngọt tự nhiên không gắt đắng, và rót mọi tách latte bằng trọn vẹn sự tỉ mỉ dù là 7 giờ sáng vội vã hay chiều Chủ Nhật thảnh thơi.",
+    "cafeProcessTitle": "Chút kiên nhẫn. Tách cà phê tròn vị.",
+    "cafeVisitTitle": "Ghé uống món quen. Thử thêm vị hạt mới.",
+    "cateringHeroTitle": "Cà phê cho cả đội ngũ.",
+    "cateringBoxesTitle": "Niềm vui được gói gọn trong từng hộp.",
+    "cateringProcessTitle": "Từ quầy pha chế đến bàn làm việc.",
+    "cateringFormTitle": "Lên đơn cà phê cho nhóm của bạn.",
+    "cateringFormSubtitle": "Vui lòng gửi yêu cầu trước ít nhất 48 giờ để tụi mình rang hạt, ủ lạnh và chuẩn bị chu đáo nhất."
+  }
+}
